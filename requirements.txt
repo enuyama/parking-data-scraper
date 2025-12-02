@@ -1,0 +1,8 @@
+# Selenium - ブラウザ自動化
+selenium==4.36.0
+
+# WebDriver Manager - ChromeDriverの自動管理
+webdriver-manager==4.0.2
+
+# Python-dotenv - 環境変数管理（ログイン情報など）
+python-dotenv==1.0.0
